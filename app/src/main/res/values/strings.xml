@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Word Helper</string>
+    <string name="accessibility_service_description">Watches text you type to show instant word definitions and better word suggestions in a floating popup. Text is only sent to a dictionary lookup service to fetch a definition and synonyms — nothing is stored or shared elsewhere.</string>
+</resources>
