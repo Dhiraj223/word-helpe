@@ -35,7 +35,7 @@
         android:id="@+id/enableOverlayButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="2. Allow \"Display over other apps\"" />
+        android:text="2. Allow &quot;Display over other apps&quot;" />
 
     <TextView
         android:layout_width="match_parent"
